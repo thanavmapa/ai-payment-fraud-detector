@@ -1,0 +1,9 @@
+amount,location,time,merchant,device,fraud
+1200,IN,10,Amazon,Mobile,0
+54000,US,2,Unknown,Desktop,1
+300,IN,15,Flipkart,Mobile,0
+92000,AE,1,Unknown,Mobile,1
+150,IN,18,Swiggy,Mobile,0
+60000,UK,3,Unknown,Desktop,1
+500,IN,12,Myntra,Mobile,0
+78000,US,0,Unknown,Mobile,1
