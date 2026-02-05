@@ -1,2 +1,2 @@
-# ai-payment-fraud-detector
-prototype part of my UNI upi app " AI-powered system to detect fraudulent digital payment transactions using machine learning models, feature engineering, and real-time prediction APIs"
+![Python](https://img.shields.io/badge/python-3.10-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
